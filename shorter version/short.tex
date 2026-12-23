@@ -1,0 +1,246 @@
+\documentclass[12pt]{article}
+\usepackage{graphicx} % Required for inserting images
+\usepackage{enumitem}
+\usepackage[letterpaper, margin=2.54cm]{geometry}
+\usepackage{amssymb}
+\usepackage{lineno}
+%\linenumbers
+%\modulolinenumbers[5]
+\usepackage{amsmath}
+\usepackage{bm}
+\usepackage{mathptmx}
+\usepackage{titlesec}
+\titlespacing*{\section}{0.5pt}{1ex plus .5ex minus .3ex}{0.5ex}
+\titlespacing*{\subsection}{0.5pt}{0.5ex plus .5ex minus .3ex}{0.3ex}
+\usepackage{setspace}
+\usepackage{stmaryrd}
+\doublespacing
+
+%\renewcommand{\footnotesize}{\small}
+
+\usepackage[authoryear,round]{natbib}
+\bibliographystyle{chicago}
+
+\title{\Large The Necessity of Essence and the Essence of Necessity}
+\author{}
+\date{}
+\begin{document}
+\setlength{\parskip}{6pt}
+\setlength{\parindent}{1em} 
+\maketitle
+\vspace{-1cm}
+% Your content starts here
+\citet{Fine1994-FINEAM-2} argued against analyzing essence in terms of \textit{de re} modality. Instead, he held metaphysical necessity to be explained in terms of essence. Several others \citep[e.g.,][]{Lowe2012-LOWWIT-2,Wallner2020-WALEEA-6} have also developed accounts on which all metaphysical necessity is explained, and more specifically, grounded in essence. I term such accounts ``\textit{essentialism on the source of necessity}'', or simply ``\textit{essentialism}''. 
+
+Essentialism implies the \textit{Necessity Principle} (NP): all facts obtaining essentially are necessary. An existing challenge asks how essentialists can ensure (NP) without specifying \textit{what it is to obtain essentially} in modal terms, which would be circular \citep[e.g.,][]{Romero2019-ROMMIN,Mackie2020-MACMBE}. Independently of this challenge, I raise a new question. Essentialists must also take (NP) to hold \textit{necessarily}; and by their own lights, (NP) must then obtain in virtue of the nature of something. But of what?
+
+In this paper, I argue that the only viable answer is that (NP) obtains in virtue of the nature of \textit{what it is to be necessary}; every other candidate fails. This also suggests that the existing challenge looks in the wrong place: we should expect the nature of what it is to be necessary, not the nature of what it is to obtain essentially, to ensure (NP). 
+
+After some terminological clarifications, \S 2 presents (NP) and the challenge it raises for essentialism, and argues that (NP) must itself be necessary, which leads to the question of in virtue of whose nature it obtains. \S\S 3--4 eliminate the other candidates, and \S5 defends the thesis that (NP) obtains in virtue of the nature of what it is to be necessary. Finally, \S 6 shows that the challenge can be answered by appealing to the nature of what it is to be necessary. I do not argue that essentialism is true, or better than competing theories. I examine what follows from essentialism, and show that a consequence of it can answer an existing challenge to it. 
+
+
+%------------------------------
+
+\section{Background}
+\vspace{-0.5cm}
+\subsection{Terminology}
+
+%------------------------------
+By ``necessity'' I mean \textit{metaphysical} necessity unless otherwise indicated. I use ``$\Box$'' as an operator (i.e., a higher-order predicate) for it, read as ``\textit{to be metaphysically necessary}''. Similarly, by ``grounding'' I mean metaphysical strict grounding unless otherwise indicated. By ``essence'', I mean \textit{mediate and consequential} essence, following \citet{Fine1995-FINTLO,Fine1995-FINSOE}. That is, the essence of $F$ incorporates the essence of things that are involved in the essence of $F$; and what logically follows from the essence of $F$ is also an essence of $F$. For instance, suppose that it is essential to $\{\text{Socrates}\}$ that $\{\text{Socrates}\}$ contains Socrates, and it is essential to Socrates that Socrates is a human. Then it is also essential to $\{\text{Socrates}\}$ that Socrates is human (in the mediate sense), and hence that $\{\text{Socrates}\}$ contains a human (in the consequential sense). 
+
+A further distinction is that between objectual and generic essence \citep{Fine2015-FINUFF}. Objectual essence is the essence of first-order objects: for instance, the fact that $\{\text{Socrates}\}$ contains Socrates is \textit{objectually} essential to the object $\{\text{Socrates}\}$. But there would also be essence of non-first-order entities, intuitively, \textit{what it is to be such-and-such}. For example, it is reasonable to say that it is essential to \textit{what it is to know} that whatever is known is true. This is not objectually essential to the proposition that is being known: propositions may not be first-order objects; and not all knowable propositions are essentially true. 
+
+I use \citeauthor{Fine2015-FINUFF}'s (\citeyear{Fine2015-FINUFF}) notation: $\varphi \bm{\leftarrow}_{x_1, \dots ,x_n} F(x_1, \dots ,x_n)$ means that $\varphi$ is generically essential to $F$, and $\psi \bm{\leftarrow} \chi$ means that $\psi$ is generically essential to $\chi$. Objectual essence is treated as a generic essence of a \textit{rigid predicate} $\lambda x. (x = a \lor x = b \lor \dots)$, where $a, b, \dots$ are names for first-order objects. Thus, to say $\varphi$ is objectually essential to $a$, I write ``$\varphi \bm{\leftarrow}_x x = a$''. I also adopt Fine's notation for generic full strict grounding, where $G(x_1, \dots, x_n) \bm{\rightarrow}_{x_1, \dots ,x_n} H(x_1, \dots ,x_n)$ means $G$ grounds $H$. Both arrows are non-factive: neither $\varphi \bm{\leftarrow} \psi$ nor $\varphi \bm{\rightarrow} \psi$ implies $\varphi$ or $\psi$. In particular, facts essential to something\footnote{Expressions like ``something'', ``thing'', ``entities'', etc. should not be taken to include only first-order objects.} may not obtain; nor need what is essential to something be a fact. Sometimes I will use ``an essence of $F$'' to denote something essential to $F$, while reserving ``nature'' for the non-further-entity sense of essence \citep{Lowe2008-LOWTNO}.
+
+As \citet[299]{Fine2015-FINUFF} indicated, both arrows imply their material analogues: $\varphi \bm{\leftarrow} \psi$ implies $\psi \supset \varphi$, and $\chi \bm{\rightarrow} \theta$ implies $\chi \supset \theta$. $\varphi \bm{\leftarrow}_{x_1, \dots ,x_n} F(x_1, \dots ,x_n)$ and $G(x_1, \dots ,x_n) \bm{\rightarrow}_{x_1, \dots ,x_n} \psi$, in turn, imply $\forall x_1 \dots \forall x_n (F(x_1, \dots ,x_n) \supset \varphi)$ and $\forall x_1 \dots \forall x_n (G(x_1, \dots ,x_n) \supset \psi)$ respectively. 
+
+For the factive notion of essence I use the phrase ``to obtain essentially'', or ``to obtain in virtue of the nature of $F$''. These phrases are not interchangeable with ``to be essential'' or ``to be essential to $F$''. Here what obtains essentially, i.e., obtains in virtue of the nature of something, must be a fact; and if $\varphi$ obtains essentially, it obtains \textit{simpliciter}. A fact obtaining in virtue of the nature of something is essential to the thing in question; but not vice versa. To express that $\varphi$ obtains in virtue of the nature of $F$, I borrow the traditional notation from \citet{Fine1995-FINTLO} and write ``$E_F \varphi$'' to mean that $\varphi$ obtains in virtue of the nature of $F$, where ``$F$'' is possibly 0-placed. Likewise, to say that $\varphi$ obtains in virtue of the objectual nature of $a, b, \dots$, I write ``$E_{\lambda x. x=a \lor x=b \lor \dots} \varphi$''. 
+
+By ``an essence fact'' I mean a fact of the form $\varphi \bm{\leftarrow} \psi$. I assume that if $\varphi \bm{\leftarrow}_{x_1,\dots,x_n} F(x_1,\dots,x_n)$, then the essence fact obtains in virtue of the nature of $F$: $E_F (\varphi \bm{\leftarrow}_{x_1,\dots,x_n} F(x_1,\dots,x_n))$. By ``a realized essence fact'' I mean a fact of the form $E_F \varphi $. As usual, I also assume that $E_F \varphi \supset E_F E_F \varphi$.
+
+Finally, I introduce the operator ``$\epsilon$'', which reads ``to obtain essentially''. $p$ obtains essentially just in case it obtains in virtue of the nature of something: for any possibly 0-placed predicate $F$, $E_F p$ implies $\epsilon p$; and $\epsilon p$ implies that there is a possibly 0-placed predicate $F$ such that $E_F p$. 
+
+\subsection{Essentialism on the source of necessity}
+
+Throughout the discussion, I focus on the strong thesis that for any necessary fact $p$, $\Box p$ is fully grounded in the fact that $\epsilon p$. Except where it might cause ambiguity, by ``\textit{essentialism on the source of necessity}'', or simply ``\textit{essentialism}'' I mean this thesis. Here the grounding is generic: \textit{what it is to obtain essentially} generically grounds \textit{what it is to be necessary}, viz., $\epsilon p \bm{\rightarrow}_p \Box p$.
+
+Essentialism can be regarded as an account of the ultimate source of necessity \citep{Hale2002-HALTSO-27}. A source of necessity metaphysically explains why a necessary fact is necessary. It is customary, for instance, to explain the necessity of the fact that Hesperus $=$ Phosphorus by the actual identity and the necessity of identity. Yet this cannot be the \textit{ultimate} source for necessity, for in explaining the necessity of the fact that Hesperus $=$ Phosphorus we appealed to the necessity of identity. We might further ask why, then, every identity between an object and itself is necessary; and if it is again explained by appealing to the necessity of another fact, we might ask why \textit{that} fact is necessary, and so on. 
+
+
+The chain of explanation may continue infinitely, or end at a primitive necessity, where no further explanation can be given. Finally, the chain might end if one could provide an explanation for the necessity in question with a non-modal source. In this case, the non-modal terminus would then be the \textit{ultimate} source of the particular necessity which was initially at stake. 
+
+
+Essentialism, then, implies the following two theses: that the ultimate sources of \textit{all} necessities are realized essence facts, and that the source of a necessity is its ground. The first thesis is particularly strong. Some philosophers favor a weaker view: that some necessities have their ultimate sources in essence facts, but others do not \citep[e.g.,][]{Hale2013-HALNBA,Godman2020-MALEPA-3,Correia2021-COREMA-3}. In this paper, I focus on the more ambitious thesis that \textit{all} necessities are grounded in realized essence facts. 
+
+While the grounding thesis is explicitly endorsed by some philosophers \citep[e.g.,][]{Lowe2012-LOWWIT-2, Hale2013-HALNBA, Wallner2020-WALEEA-6}, \citet{correia2024non} suggests that it is not forced upon theorists who wish to seek the ultimate source of necessity in essence. Instead of grounding, one might hold that necessity is reduced to, or defined in terms of essence (as in \citealp{Fine1994-FINEAM-2,Fine1995-FINTLO}; though see below), or that there is a generic identity between essence facts or their logical consequences, and necessities (as in \citealp{Correia2021-COREMA-3}). I grant that these are real possibilities, but by ``essentialism'' I focus only on accounts that involve the grounding thesis. Nevertheless, it should be noted that the grounding thesis is sometimes implicit. For example, Fine, when defining \textit{to be necessary} in terms of \textit{to be essential to all objects}, arguably has a real constitutive definition in mind, which yields both grounding and essence claims \citep{Fine2015-FINUFF}. 
+
+Some comments should also be made on the occasional restriction to \textit{objectual} essence as a source of necessity, as in \citet[9]{Fine1994-FINEAM-2} or \citet[150]{Hale2013-HALNBA}.\footnote{
+Essences are not always necessary on views that treat the essence of what it is to be something as a constitutive necessary condition \citep{Fine2015-FINUFF}, or as something generically identical with it \citep{Correia2017-CORGEA}. For example, let ``$sg$'' stand for the fact that \textit{snow is green}. Then it is extremely plausible that $sg \bm{\leftarrow} sg$; yet certainly it is not necessary that snow is green. After all, it does not even actually obtain. This might seem to motivate the restriction to objectual essence, since we clearly cannot license $\Box sg$. However, $sg \bm{\leftarrow} sg$ simply does not grant $\epsilon sg$ in our sense. As I mentioned earlier, the \textit{essence fact} about $F$ --- not the essence of $F$ --- obtains in virtue of the nature of $F$. Thus, $sg \bm{\leftarrow} sg$ licenses only $E_{sg} (sg \bm{\leftarrow} sg)$. And since arrows imply material analogues, we could infer $E_{sg} (sg \supset sg)$, and, of course, $\epsilon (sg \supset sg)$. This is acceptable, since we would have no problem accepting $\Box (sg \supset sg)$: necessarily, snow is green if snow is green.} But it seems that this restriction is hard to maintain. For example, consider the necessary fact that \textit{all bachelors are unmarried}. Let ``$U$'' stand for ``\textit{to be unmarried}'' and ``$B$'' stand for ``\textit{to be a bachelor}''. With generic essence we can have $Ux \bm{\leftarrow}_x Bx$, which yields $E_B (Ux \bm{\leftarrow}_x Bx)$, and thus $E_B \forall x (Bx \supset Ux)$. This would ground $\Box \forall x (Bx \supset Ux)$. But it is not clear at all how an essentialist could account for this necessity by appealing only to objectual essence. Certainly, it is not by the nature of all bachelors that they are unmarried, since each of the bachelors is merely contingently unmarried. Therefore, I will discard the restriction to \textit{objectual} essence throughout the discussion.
+%-------------------------------------
+
+\section{The necessity principle and its necessity}
+
+%-------------------------------------
+
+Recall that essentialism includes the claim that $\epsilon p \bm{\rightarrow}_p \Box p$. Since the arrows imply their material analogues, essentialism implies what \citet{Mackie2020-MACMBE} calls the ``Necessity Principle'': 
+\vspace{-\parskip}
+\begin{itemize}
+    \item[(NP)] $\forall p(\epsilon p \supset \Box p)$ 
+\end{itemize}
+
+Various candidates for counterexamples to (NP), and thus to essentialism, have been suggested. For example, some facts about an object's persistence and destruction conditions, or facts about its individuation or sortal membership are contingent. And if what obtains in virtue of the nature of something is only roughly characterized as a fact about what it is to be that thing or its real definition \citep[e.g.,][]{Fine1994-FINEAM-2,Lowe2008-LOWTNO}, critics can plausibly say that these contingent facts qualify as facts obtaining essentially (\citealp{Leech2018-LEEEAM, Mackie2020-MACMBE}; see also \citealp{Wildman2018-WILATR-7} for different kinds of counterexamples). 
+
+
+Essentialists, of course, can reply to the alleged counterexamples one by one, by arguing that each contingent fact does not obtain essentially. But the challenge can be formulated as a general worry that does not admit piecemeal reply (\citealp{Romero2019-ROMMIN,Mackie2020-MACMBE}; see also \citealp{Noonan2018-NOOTNA, Casullo2020-CASEAE-8}). The difficulty is to specify what it is to obtain essentially (viz., $\epsilon$) in such a way as to exclude these contingent facts. $\epsilon$ must be either modal or non-modal, but neither option seems satisfactory. On the one hand, essentialists should not understand $\epsilon$ in terms of a fact being necessary, since that would be blatantly circular. On the other hand, if there is no modal import at all in $\epsilon$, essentialists cannot ensure that all facts obtaining essentially are necessary. As \citet[252]{Mackie2020-MACMBE} asks, how can essentialists ``deliver a modal rabbit out of a non-modal hat''?
+
+
+This is one problem concerning (NP), and I will return to it in \S 6. Here I raise a different question regarding (NP): in virtue of whose nature does (NP) obtain?
+
+
+Not only should essentialists endorse (NP), but they should also take (NP) to hold \textit{necessarily}. There are various possible reasons for this. If an essentialist sides with \textit{grounding necessitarianism}, viz., the thesis that the grounds necessitate the grounded \citep[e.g.,][]{Fine2012-FINGTG,Trogdon2013-TROGNO,Wilsch2015-WILTNA-10}, it naturally follows that (NP) is necessary. But even if one favors \textit{grounding contingentism}, viz., the thesis that the grounds do not necessitate the grounded \citep[e.g.,][]{Leuenberger2014-LEUGAN, Skiles2015-SKIAGN}, taking (NP) to be contingent conflicts with plausible metaphysical assumptions. 
+
+Let me reason with possible worlds without giving metaphysical import. Suppose (NP) is not necessary in the actual world $@$. Then there is a possible world $w$ accessible from $@$ where $\exists p (\epsilon p \land \lnot \Box p)$. Under essentialism, any witness $q$ either does not obtain essentially in $@$, or it does and therefore $\Box q$ holds in $@$ while $\Box q$ fails in $w$. In the first case, there is a fact obtaining essentially in some nonactual world but not in $@$. This is particularly puzzling since essentialists also hold that $\epsilon \varphi \supset \Box \epsilon \varphi $\footnote{Immediate from $E_F \varphi \supset E_F E_F \varphi$ and (NP).}, thus any fact obtaining essentially in $@$ must obtain essentially in all accessible worlds, while the converse fails. In other words, nonactual worlds can have contingent realized essence facts, but the actual world cannot. Yet nothing should privilege $@$ in this respect. In the second case, since $\Box q$ fails in $w$ but holds in $@$, we straightforwardly get a counterexample to the S4 principle: $\Box \varphi \supset \Box \Box \varphi$, which is commonly thought to hold for metaphysical modality. 
+
+Thus, essentialists should admit that (NP) is necessary. And given essentialism, (NP) is necessary just in case it obtains in virtue of the nature of something. Yet of what?
+
+A natural way to answer would be to inspect (NP) itself. Its formalization comprises a universal quantification over facts, $\epsilon$, a material conditional, and $\Box$. But it should be obvious that (NP) cannot obtain in virtue of the nature of the material conditional, which is merely truth-functional.\footnote{Since the material conditional follows from the grounding arrow, one might instead suggest that (NP) may obtain in virtue of the nature of \textit{grounding}. Although (NP) is not a grounding thesis, one might take $\epsilon p \bm{\rightarrow}_p \Box p$ to obtain in virtue of the nature of grounding, and thus (NP) obtains in virtue of the nature of grounding in the mediate and consequential sense. But it still seems too farfetched: it is mysterious why the nature of grounding must grant a particular instance of grounding, when neither the ground nor the grounded is the grounding operator. Also observe that proposals to explain what grounds what by essence appeal to the essence of the ground or the grounded \citep[e.g.,][]{Fine2012-FINGTG,Dasgupta2014-SHATPO-48,Wallner2021-WALTGO-18}, not the essence of grounding.} That leaves the quantifier, $\epsilon$, and $\Box$. It might seem equally farfetched to think that (NP) obtains in virtue of the nature of the universal quantifier over facts. But instead a proponent might hold that (NP) obtains in virtue of the nature of \textit{all facts}: for each individual fact $q$, it obtains in virtue of the nature of $q$ that $\epsilon q \supset \Box q$; and if it is somehow given that the class of facts contains \textit{all} facts, (NP) would obtain in virtue of the nature of all facts.
+
+Could (NP) obtain in virtue of the nature of anything else? Trivially, if (NP) obtains in virtue of the nature of one of the candidates above, then it also obtains, in the mediate sense, in virtue of the nature of anything whose essence involves that candidate. I set such cases aside, since such cases add nothing new. Still, one might propose that (NP) obtains in virtue of the nature of some fundamental metaphysical laws.
+
+In sum, four candidates remain: (NP) obtains in virtue of the nature of $\epsilon$, of all facts, of some fundamental metaphysical laws, or of $\Box$. In the following sections, I argue in detail that every candidate except the last fails.
+
+
+
+%---------------------------------
+
+\section{Obtaining in virtue of the nature of $\epsilon$}
+
+
+
+\citet{Wilsch2017-WILSMP-3} and \citet{Wallner2020-WALEEA-6} have already suggested that (NP), or something stronger, obtains in virtue of the nature of $\epsilon$, although Wilsch is not an essentialist in our sense. Wilsch takes (NP) itself to obtain in virtue of the nature of $\epsilon$, whereas Wallner and Vaidya take both $\forall p (\epsilon p \supset \Box \epsilon p)$ and $\forall p (\epsilon p$ \textit{can explain} $\Box p)$ to obtain in virtue of the nature of $\epsilon$. Since $\epsilon p \supset \Box \epsilon p$ entails (NP), they also hold, in the consequential sense, that (NP) obtains in virtue of the nature of $\epsilon$. Following Wilsch, let us term the thesis that (NP) obtains in virtue of the nature of $\epsilon$ ``Modal Essence of Essence'', ``(MEE)'' for short: 
+\vspace{-\parskip}
+\begin{itemize}
+    \item[(MEE)] $E_\epsilon \forall p (\epsilon p \supset \Box p)$.
+\end{itemize}
+
+[In the subsequent paragraphs I examine \citet{Romero2023-CAROEN}'s argument against essentialism with (MEE). I argue that his argument works only if \citet{Correia2017-CORGEA}'s conception of essence or something similar is granted. Omitted due to the word limit.]
+
+
+Essentialism is incompatible with (MEE), since (MEE) implies that $\epsilon$ essentially depends on $\Box$, which contradicts the thesis that $\epsilon$ grounds $\Box$. $x$ essentially depends on $y$, in Fine's terms, ``if $y$ is a constituent of a proposition that is true in virtue of the identity of $x$'' (\citealp[275]{Fine1995-FINXD}; the term ``essential dependence'' follows \citealp{Correia2008-COROD}). Since $\Box$ is a constituent of the proposition that (NP), it follows from (MEE) that $\epsilon$ depends on $\Box$. But notice that standard understandings of ground \citep[e.g.,][]{Schaffer2009-SCHOWG,Rosen2010-ROSMDG,Fine2012-FINGTG} take the grounds to be strictly prior to the grounded. Hence, from the essentialist thesis that $\epsilon$ grounds $\Box$, it follows that $\epsilon$ is prior to $\Box$, which implies that $\epsilon$ cannot depend on $\Box$.\footnote{
+    Following \citet{Fine1995-FINXD}, I use the term ``dependence'' for the fundamentality relation that does \textit{not} imply asymmetry (\citeyear[282--3]{Fine1995-FINXD}). If $X$ depends on $Y$, one can only infer that $X$ is \textit{not prior} to $Y$, since it is still possible that $Y$ is dependent on $X$. The term ``prior to'' is reserved for the asymmetric fundamentality relation.
+} In short, while it follows from (MEE) that $\epsilon$ depends on $\Box$, essentialism implies that $\epsilon$ cannot depend on $\Box$. Therefore, (MEE) is incompatible with essentialism.
+
+Below I clarify two things. First, (MEE) yields that $\epsilon$ depends on $\Box$ even though I use the consequential notion of essence. Second, it is reasonable to think that essential dependence can rule out some grounding claims.
+
+The appeal to essential dependence may seem illegitimate, since I am operating with the consequential sense of essence. The notion of essential dependence is usually formulated in terms of constitutive essence, and for good reasons. For example, suppose that the standard definition of ``$\Leftrightarrow$'' also gives a generic grounding claim: $((p \supset q) \land (q \supset p)) \bm{\rightarrow}_{p,q} (p \Leftrightarrow q)$. The obvious implication is that $\supset$ is strictly prior to  $\Leftrightarrow$. Yet since $p \Leftrightarrow p$ is a logical truth, it would obtain in virtue of the nature of anything in the consequential sense, including $\supset$: $E_{\supset} (p \Leftrightarrow p)$. And supposing consequential essence also grants essential dependence we get that $\supset$ depends on $\Leftrightarrow$, contradicting the priority of $\supset$.
+
+If (NP) obtains in virtue of the nature of $\epsilon$ in the constitutive sense, the aforementioned worry does not arise, and my argument still stands. It also survives some cases where (NP) obtains in virtue of the nature of $\epsilon$ in the consequential sense. For example, essentialists might prefer to take the biconditional $\forall p (\epsilon p \Leftrightarrow \Box p)$ --- which logically implies (NP) --- to obtain in virtue of the nature of $\epsilon$ in the constitutive sense, so that (NP) obtains in virtue of the nature of $\epsilon$ in the consequential sense. I find this proposal reasonable. Nevertheless, my argument retains its full force, for ``$\Box$'' occurs in the biconditional proposition as well.
+
+So we must examine \textit{how} (NP) could obtain in virtue of the nature of $\epsilon$ in the consequential sense. Let $\Gamma^\epsilon$ be the set of propositions that are true in virtue of the nature of $\epsilon$ in the constitutive sense. Then (NP) obtains, in the consequential sense, in virtue of the nature of $\epsilon$ only if $\Gamma^\epsilon$ entails the proposition that (NP). There are four possibilities:
+\begin{singlespace}
+    \vspace{-\parskip}
+    \begin{itemize}[align=left]
+    \item[(1)] $\Gamma^\epsilon \vdash \bot$;
+    \item[(2)] It follows from $\Gamma^\epsilon$ that if $\epsilon \varphi$ then $\varphi$ follows logically;
+    \item[(3)] for some $\varphi \in \Gamma^\epsilon$, $\varphi$ has $\Box$ as a constituent;
+    \item[(4)] for some $\varphi \in \Gamma^\epsilon$, $\varphi$ has $\Diamond$ as a constituent.
+\end{itemize}
+\vspace{-\parskip}
+\end{singlespace}
+These four cases are not mutually exclusive, but they are exhaustive under any standard normal modal logic.\footnote{The proof is omitted due to the word limit.} Below I will show that (1)--(2) are untenable, whereas under (3) and (4) $\epsilon$ still essentially depends on $\Box$, or $\Diamond$. 
+
+As for (1), since what obtains essentially obtains simpliciter, endorsing (1) amounts to taking the world to be inconsistent. This is presumably not a price many philosophers want to pay, and those who are willing to accept paraconsistency would typically refuse to say we can infer everything from inconsistent premises, including (NP). As for (2),
+notice that since (MEE) yields $\epsilon$(NP), (2) results in $\vdash$(NP). However, it is clear that (NP) is not a theorem in any standard modal logic. Of course, one could construct a logic in which (NP) is a theorem. But adopting such a logic requires justification for treating (NP) as a logical theorem. And since theorems are thought to be necessary, we will thereby need a justification for treating (NP) as \textit{necessary}. Thus, appealing to a new logical system merely brings us back to the original question.
+
+
+As for (3), if a proposition that is true, in the constitutive sense, in virtue of the nature of $\epsilon$ contains $\Box$, then $\epsilon$ indeed depends on $\Box$. And as I argued, this contradicts essentialism. To show that (4) contradicts essentialism requires more care. If $\Diamond$ is defined as $\lnot \Box \lnot$, one cannot get (4) without (3). But one might reduce $\Box p$ to $\lnot \Diamond \lnot p$, or take the two operators to be interdependent. I have so far taken $\Box$ to be the fundamental modal operator, and essentialism to be an account of the source of \textit{necessity}, not of other kinds of metaphysical modality. However, this assumption has been made only because it facilitates the discussion. Essentialism can also be formulated in terms of possibility: $\lnot \epsilon \lnot q$ grounds $\Diamond q$. If $\Diamond$ is more fundamental than $\Box$, essentialism probably should undergo such a modification; and if $\Box$ and $\Diamond$ are interdependent, perhaps essentialism should be split into two theses $\epsilon p \bm{\rightarrow}_p \Box p$ \textit{and} $\lnot \epsilon \lnot q \bm{\rightarrow}_q \Diamond q$. But once such a modification is made, (4) contradicts essentialism, for it implies that $\epsilon$ is dependent on $\Diamond$.
+
+I have argued that endorsing (MEE) makes $\epsilon$ essentially dependent on $\Box$ anyway. Still, someone might deny that this precludes $\epsilon$ grounding $\Box$. The reasoning for the preclusion runs as follows: (i) if $F$ essentially depends on $G$, $F$ is not prior to $G$; (ii) if $F$ grounds $G$, $F$ is prior to $G$. Conclusion: if $F$ essentially depends on $G$, $F$ cannot ground $G$. Yet one might contend that the argument equivocates: it is disputable whether ``prior to'' in (i) and (ii) express the same metaphysical relation \citep{Vogt2026-VOGDAD-2}. 
+
+However, to draw the conclusion, one need not hold that (i) and (ii) operate with the same notion of priority. One need only hold that there cannot be opposite-heading of two priority relations (where $F$ is prior to $G$ in one sense and $F$ depends on $G$ in the other sense). This is secured, for example, if both grounding and essence give constitutive conditions, where presumably constitutiveness cannot be circular \citep{Fine2015-FINUFF}. Or it would be secured if $\varphi \bm{\leftarrow} \psi$ amounts to the claim that $\lnot \varphi$ weakly grounds $\lnot \psi$ \citep{brast2020towards}. I am inclined to think that the account of \citet{Fine2015-FINUFF} is largely correct, but to argue for the general metametaphysical theory would exceed the scope of the paper. Still, some direct arguments for the opposite-heading of priorities should be dealt with. 
+
+\citet[519]{Vogt2026-VOGDAD-2} suggests that, on the Aristotelian account of properties, there can be cases where $E_{\lambda x. x=a} Pa$ but $Pa$ grounds the fact that the property $P$ exists. Vogt seems to regard this as a case in which $a$ is both prior to $P$ (by grounding) and dependent on $P$ (by essential dependence). However, in the grounding claim ``$P$'' is used as a name for a first-order object, and in the essence claim it is a predicate. Thus, all that follows is that $a$ is not prior (by essential dependence) to \textit{what it is to be P}, while $a$ is prior (by grounding) to the \textit{property} $P$. This is clearly not a case of opposite-heading.
+
+\citet{Vogt2026-VOGDAD-2, Vogt2026-VOGUEH} also lists various specific cases where one might contend that $Fx \bm{\rightarrow}_x Gx$ but $E_F \forall x(Fx \supset Gx)$ \citep[see also][]{Correia2018-CORODG}. Of course, Vogt is cautious not to present any example as definitive, but suggests that, taken together, they give enough force for one to take the possibility of opposite-heading seriously. I disagree: even if the grounding claim and the essentiality of the conditional are correct, those examples admit a uniform treatment. The treatment is to take the conditional to obtain in virtue of the nature of the \textit{grounded}, not of the ground. For example, Vogt holds in both papers that $a$ \textit{promises to} $p$ grounds $a$ \textit{has an obligation to} $p$, while it obtains in virtue of the nature of \textit{what it is to promise} that (\textit{one promises to} $p \supset$ \textit{one has an obligation to} $p$). Of course, one may deny that this conditional obtains essentially at all. But if it does, my treatment is to say it obtains in virtue of the nature of \textit{what it is to have an obligation} that (\textit{one promises to} $p$ $\supset$ \textit{one has an obligation to} $p$).\footnote{One might object that such a treatment is \textit{ad hoc}. But notice that the treatment does not increase the theoretical complexity of priority, but reduces it. If the priority by grounding and the priority by essential dependence were so fundamentally different that opposite-heading would be permitted, it seems that there should be two fundamentally different accounts of metaphysical priority, and perhaps even two different kinds of fundamental reality. In the absence of such an account, I regard my move as justified.} 
+
+Therefore, insofar as essentialists seek to ground $\Box$ --- or $\Diamond$ --- in $\epsilon$, they must reject (MEE): (NP) cannot obtain in virtue of the nature of $\epsilon$.
+
+%------------------------
+
+\section{\large Obtaining in virtue of the nature of fundamental laws, or of all facts}
+%--------------------------
+
+Similar considerations rule out the proposal that (NP) obtains in virtue of the nature of some fundamental laws, that is:
+\vspace{-\parskip}
+\begin{itemize}
+    \item[(MEL)]\footnote{Modal Essence of Laws.} $E_L \forall p(\epsilon p \supset \Box p)$, where ``$L$'' stands for the fundamental laws in virtue of whose nature (NP) allegedly obtains.
+\end{itemize}
+
+By essential dependence, (MEL) implies that $L$ depends on $\Box$, and therefore $\Box$ is at least as fundamental as those laws, i.e., fundamental. But given essentialism, $\Box$ is grounded in $\epsilon$, and thus not fundamental.\footnote{I assume the minimalist worldview of \citet{Fine2001-FINTQO}, where ungroundedness is a necessary (but perhaps not sufficient) condition for something to be fundamental.} Again, the argument operates with the consequential notion of essence, but by the same reasoning as \S 3, we can show that (MEL) requires some proposition with $\Box$ or $\Diamond$ as constituent to be true in virtue of the nature of $L$ in the constitutive sense. Thus, (MEL) implies that $L$, which is supposed to be fundamental, depends on $\Box$ which is not fundamental according to essentialism. Therefore, essentialists cannot appeal to (MEL) to account for the necessity of (NP).
+
+Considerations on essential dependence likewise rule out the suggestion that (NP) obtains in virtue of the nature of \textit{all} facts. According to this suggestion, for each fact $p$, $\epsilon p \supset \Box p$ obtains in virtue of the nature of $p$. But suppose the fact $q$ is fundamental, or at least prior to $\Box$. The suggestion gives that $E_q (\epsilon q \supset \Box q)$, which implies that $q$ essentially depends on $\Box$, contradicting essentialism.
+
+But there is another suggestion worth discussing. Instead of appealing to the essence of \textit{all facts}, we may appeal to the essence of \textit{what it is to be a fact}. That is:
+\vspace{-\parskip}
+\begin{itemize}
+    \item[(MEF)]\footnote{Modal Essence of Facts.} $(\epsilon X \supset \Box X) \bm{\leftarrow}_X \textit{Fact}(X)$.
+\end{itemize}
+(MEF), by itself, only yields $E_{\textit{Fact}} \forall X (\textit{Fact}(X) \supset (\epsilon X \supset \Box X))$. But it is extremely plausible that it obtains in virtue of the nature of what it is to be a fact, or of the quantifier over facts, that every fact is a fact: $E_{\textit{Fact}}\forall p \ \textit{Fact}(p)$ or $E_{\forall} \forall p \ \textit{Fact}(p)$. Then, given (MEF), each yields $E_{\textit{Fact}}$(NP) or $E_{\forall}$(NP) respectively, and each of them can ground $\Box$(NP). 
+
+However, (MEF) seems metaphysically implausible. Intuitively, if the primary subjects of being necessary and of obtaining essentially are facts, \textit{what it is to be a fact} should not depend on $\Box$ or $\epsilon$. Among the variety of facts, only a proper subclass would obtain essentially (and therefore would be necessary, given essentialism). I submit that this gives at least a \textit{prima facie} reason to think \textit{what it is to be a fact} does not depend on $\epsilon$, especially if essentialists hold that a \textit{fact}'s being necessary is grounded in a \textit{fact}'s obtaining essentially. To draw an analogy, it is more plausible to think that \textit{what it is to be a natural number} is prior to \textit{what it is to be prime}, especially if we take it that a \textit{natural number}'s being prime is grounded in its having no factors other than 1 and itself. At least, one would hardly maintain that it is essential to \textit{what it is to be a natural number} that a natural number is prime if it is greater than 1 and has no factors other than 1 and itself. 
+
+%------------------------
+
+\section{Obtaining in virtue of the nature of $\Box$}
+
+%--------------------------
+The only remaining candidate, then, is that (NP) obtains in virtue of the nature of $\Box$:
+\vspace{-\parskip}
+\begin{itemize}
+    \item[(EEN)]\footnote{Essentialist Essence of Necessity.} $E_\Box \forall p (\epsilon p \supset \Box p)$ 
+\end{itemize} 
+This is what I wish to defend, provided that essentialism is correct. Here we have no problem with fundamentality. From (EEN) it follows that $\Box$ is not prior to $\epsilon$, which agrees with the grounding claim that $\epsilon p$ grounds $\Box p$. 
+
+Aside from this metametaphysical agreement, we should also examine whether (EEN) is metaphysically reasonable. One reason to endorse (EEN), of course, stems from the plausibility of essentialism. Essentialists should take (NP) to obtain in virtue of the nature of something, and other plausible candidates fail. Thus, the only remaining way to maintain essentialism is to endorse (EEN), which makes (EEN) at least as reasonable as essentialism. I will not explore the theoretical motivations for essentialism here, for it is not the aim of the paper to argue for essentialism against its rivals. Still, whatever motivates essentialism also supports (EEN). 
+
+Another way to approach (EEN) is through \citeauthor{Lowe2008-LOWTNO}'s (\citeyear{Lowe2008-LOWTNO}) slogan that \textit{essence precedes existence}. The idea, as I conceive it, is as follows. If $X$s exist, it is obviously sensible to speak of what it is to be $X$; but even if we somehow discovered that $X$s do not exist, asking or denying their existence requires at least partially knowing what it is to be an $X$ \citep[see also][]{Fine2017-FINNM-2}. Thus, if denying the existence of $X$s is sensible, there should be knowable facts regarding the nature of what it is to be $X$, regardless of the existence of $X$s. At least, we cannot deny that $p$ obtains in virtue of the nature of what it is to be $X$ merely on the basis of the nonexistence of $X$s.
+
+It is common to think that there are varieties of necessity, regardless of whether there exists a single fundamental kind of necessity from which any other necessities are derivative \citep[cf.][]{Fine2002-FINVON,Bacon2022-BACATO-5}. By \textit{essence precedes existence}, we can posit realized essence facts for each kind of necessity without being committed to its fundamentality or to its existence in an ontologically loaded sense. For example, if we let $\Box^N$ be the operator of nomic necessity, and the predicate ``$NL$'' stand for ``\textit{to be a fact of natural laws}'', it is plausible that $E_{\Box^N} \forall p (NL(p) \supset \Box^N p)$. Now we introduce another kind of necessity: the \textit{essentialist necessity}. Let ``$\Box^E$'' be the essentialist necessity operator, and further suppose that part of the nature of \textit{what it is to be essentialistically necessary} is captured by (EEN)\textsuperscript{E}: $E_{\Box^E} \forall p(\epsilon p \supset \Box^E p)$. If $E_{\Box^N} \forall p (NL(p) \supset \Box^N p)$ is plausible, so is (EEN)\textsuperscript{E}. Moreover, one can argue that metaphysical necessity just is what we previously called essentialist necessity to derive (EEN) from (EEN)\textsuperscript{E}.\footnote{The general idea of this scheme is taken from \citet[463--4]{Fine2020-Reply}, although I am unsure whether this reflects Fine's intention. \citet{Romero2023-CAROEN} interprets it in the opposite way, where Fine is taken to be committed to something similar to (MEE).} 
+
+Arguing that metaphysical necessity is essentialist necessity is beyond the scope of this paper. Still, the tenability of (EEN)\textsuperscript{E} suggests that (EEN) is not metaphysically implausible in the way that (MEF) is. If one can accept (EEN)\textsuperscript{E} but not (EEN), one should provide reasons why metaphysical necessity is crucially different from essentialist necessity. And there seems to be no quick argument for it. At least on the surface level, there are abundant similarities between them: both take facts to be their subject, both are alethic, non-epistemic and closed under logical consequence, and given some plausible assumptions, both conform to the necessitation rule, $\bm{K}$, $\bm{T}$, and $\bm{4}$,\footnote{The argument is omitted due to the word limit. The argument depends on two further assumptions (EQUIVALENCE): every essentialist necessity obtains essentially; and (DERIVATIVE): for any two (possibly 0-placed) predicates $X$ and $Y$, there is a predicate $Z$ such that if $E_X p$ or $E_Y p$ then $E_Z p$.} and so on.
+
+[In the subsequent paragraphs I argue that (EEN) and essentialism do not jointly results in a vicious circularity. (EEN) need not ground all necessity, and the thesis that if $\varphi$ contains $X$, then $E_X \varphi$ cannot explain $X(\varphi)$ is unconvincing. Omitted due to the word limit.]
+
+
+In conclusion, (EEN) is the only viable way to account for the necessity of (NP). And since essentialists must admit $\Box$(NP), they must also endorse (EEN).
+%--------------------
+
+\section{The essentialist essence of what it is to be necessary}
+%--------------------
+
+Recall the challenge that essentialists cannot ``deliver a modal rabbit out of a non-modal hat'': if what it is to obtain essentially is specified without modal notions, nothing ensures that (NP) holds; whereas if what it is to obtain essentially is specified with modal notions, explaining necessity by essence becomes circular. 
+
+This may seem like a strong objection to essentialism. Critics have also given specific arguments that the preferred understandings of what it is to obtain essentially fail to secure (NP). For example, \citet[133]{Hale2013-HALNBA} has attempted to argue for (NP) by appeal to the conception of essence that the essence of something defines its identity: $E_X F(X)$ only if $F$ is a necessary condition for something to be identical to $X$.\footnote{Although Hale's original argument was articulated in terms of objectual essence, it naturally generalizes into generic essence.} Hale proceeds to argue that, assuming $E_X F(X)$, from $\Diamond \lnot F(Y)$ it follows that $\Diamond \lnot (X = Y)$, and by the necessity of identity $\lnot (X = Y)$. By contrapositive, if $X = Y$ then $\lnot \Diamond \lnot F(Y)$; thus $\Box F(Y)$, and by identity $\Box F(X)$. Therefore, we indeed get $E_XF(X) \supset \Box F(X)$, which, universally generalized, yields (NP).\footnote{This yields (NP) even though the fact obtaining essentially is formulated in a subject-predicate form, since $F$ may be $\lambda Z. p$. Given $E_X (\lambda Z. p)X$, $E_X p$ follows in the consequential sense by $\beta$-reduction.} However, it is quickly pointed out that the step from $\Diamond \lnot F(Y)$ to $\Diamond \lnot (X = Y)$ presupposes that $E_X F(X) \supset \Box E_X F(X)$, which implies (NP) (\citealp[126]{Romero2019-ROMMIN}; \citealp[890]{Leech2021-LEEFET-2}). Thus, as a defense of essentialism in our sense, Hale's argument begs the question.\footnote{Of course, Hale himself would reply that the necessity of $E_X F(X)$ is not to be explained by further realized essence facts. Rather, it is a fundamental necessity that does not permit further explanation \citep[158]{Hale2013-HALNBA}. But this move is not open to essentialists in our sense.}\footnote{\citet[901--2]{Leech2021-LEEFET-2} and \citet[138]{Romero2019-ROMMIN} also argue that even if one endorses \citeauthor{Correia2017-CORGEA}'s (\citeyear{Correia2017-CORGEA}) conception of essence, one cannot secure (NP) by the necessity of identity without conflicting with essentialism.}
+
+
+However, these discussions look in the wrong place. I concede that critics are correct to point out that essentialists should take $\epsilon$ to be non-modal, so (NP) cannot be secured by its nature. But why focus only on the nature of $\epsilon$? Essentialists can simply say that it is the nature of $\Box$, not the nature of $\epsilon$, that ensures (NP). As the previous discussion has shown, essentialists must endorse (EEN) for an independent reason. Therefore, without bearing any further theoretical burden, essentialists can use (EEN) to reply to the current challenge: (NP) is secured by the essentialist nature of $\Box$. The conceptual link between $\epsilon$ and $\Box$, which \citet{Romero2019-ROMMIN} argues is missing, should rather be found in the nature of $\Box$, not $\epsilon$. Similarly, essentialists need not deliver a modal rabbit (the \textit{necessity} of facts obtaining essentially) out of a non-modal hat (a non-modal conception of essence). What they have to do, and are able to do, is to deliver an essentialist rabbit (the necessity of facts \textit{obtaining essentially}) out of an essentialist hat (an essentialist conception of metaphysical necessity). The underspecification of the notion of essence does not undermine (NP).
+
+
+This reply to the challenge also allows us to make sense of why many essentialists have taken (NP) to be \textit{obvious}. I agree with \citet{Romero2019-ROMMIN} that essentialists cannot take facts obtaining essentially to be \textit{ab initio} necessary. Nevertheless, there certainly is some kind of frustration when essentialists are confronted with questions like ``why are facts obtaining essentially necessary'' or ``why does something necessarily have the property that defines what it is?'' This is, I suggest, the same kind of frustration as when one is confronted with questions like ``why is water $\text{H}_2 \text{O}$?'' or ``why does Socrates' singleton set have Socrates as a member?'' As \citet{Glazier2017-GLAEE-2} argues, we can simply answer: ``that is just what water is,'' or ``that is just what the set is.'' Likewise, for the question ``why are facts obtaining essentially necessary?'', essentialists can answer: ``that is just what $\Box$ is.''\footnote{\citet{Wallner2020-WALEEA-6} also take something stronger than (NP) to be given an essentialist explanation. I differ from them only in saying that we should appeal to what obtains in virtue of the nature of $\Box$, not $\epsilon$.}
+
+%-------------
+
+\section{Conclusion}
+
+%-----------------
+
+I presented two questions concerning (NP) and essentialism: the existing challenge regarding how the nature of what it is to obtain essentially can guarantee (NP), and the new question regarding how (NP) could be necessary under essentialism. I have argued that essentialists can reply to the second question only by accepting (EEN), since the alternatives fail. I have further argued that accepting (EEN) also answers the existing challenge: (NP) is ensured not by the nature of what it is to obtain essentially, but by the nature of what it is to be necessary. Indeed, (NP) is not explicable by a non-modal conception of essence; it is explicable, however, by an essentialist conception of metaphysical modality.
+
+What I have \textit{not} argued is that essentialism is superior to its competitors. My aim in this paper has been at most defensive. I have only argued that two questions can be coherently answered by appeal to (EEN). Since essentialism implies (EEN), any argument for essentialism would also be an argument for (EEN). Furthermore, I suggested that one can also argue for essentialism by arguing that metaphysical necessity is essentialist necessity. But of course, the contrapositive of the implication also holds: if (EEN) is false, so is essentialism. Thus any criticism of (EEN) would thereby be a criticism of essentialism. Yet developing new arguments for essentialism or addressing possible criticisms of (EEN) would exceed the scope of this paper. 
+
+% --- BIBLIOGRAPHY --
+\begin{singlespace}
+    \bibliography{refs} 
+\end{singlespace}
+
+\end{document} 
